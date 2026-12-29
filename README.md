@@ -1,7 +1,7 @@
 # Jamison H. Burks, PhD
 
 **Postdoctoral Researcher · Helmholtz Munich** *(Institute of AI for Health & Institute of Computational Biology)*  
-*PhD in Bioengineering, University of California, San Diego (2025) · BS in Biomedical Engineering, University of Virginia*
+*PhD in Bioengineering, University of California, San Diego (2025) · BS in Biomedical Engineering, University of Virginia (2019)*
 
 [![Website](https://img.shields.io/badge/Website-jamisonhburks.github.io-0F4C5C?style=flat-square)](https://jamisonhburks.github.io)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-1D4ED8?style=flat-square&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?hl=en&q=Jamison+H.+Burks)
